@@ -1,0 +1,4 @@
+Java makes building console tools and 2D games fun!
+Practice arrays, loops, and object-oriented programming every day.
+File handling lets your apps save high scores and load puzzles.
+Consistent small projects beat passive watching.
