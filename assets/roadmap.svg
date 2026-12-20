@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" rx="24" fill="#f8fafc"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<g><rect x="40" y="50" width="340" height="260" rx="24" fill="#fff" stroke="#ff7a18" stroke-width="4"/><rect x="65" y="75" width="290" height="82" rx="18" fill="#ff7a18"/><text x="210" y="112" font-size="30" font-weight="800" fill="#fff">DAYS 1–10</text><text x="210" y="146" font-size="28" font-weight="700" fill="#fff">Foundations</text><text x="210" y="235" font-size="64">💻</text><text x="210" y="285" font-size="21" fill="#334155">Variables · Loops · Arrays</text></g>
+<text x="405" y="195" font-size="56" fill="#f97316">➜</text>
+<g><rect x="430" y="50" width="340" height="260" rx="24" fill="#fff" stroke="#0d9488" stroke-width="4"/><rect x="455" y="75" width="290" height="82" rx="18" fill="#0d9488"/><text x="600" y="112" font-size="30" font-weight="800" fill="#fff">DAYS 11–20</text><text x="600" y="146" font-size="27" font-weight="700" fill="#fff">OOP &amp; Collections</text><text x="600" y="235" font-size="64">🧩</text><text x="600" y="285" font-size="21" fill="#334155">Classes · Interfaces · Files</text></g>
+<text x="795" y="195" font-size="56" fill="#0d9488">➜</text>
+<g><rect x="820" y="50" width="340" height="260" rx="24" fill="#fff" stroke="#123a6d" stroke-width="4"/><rect x="845" y="75" width="290" height="82" rx="18" fill="#123a6d"/><text x="990" y="112" font-size="30" font-weight="800" fill="#fff">DAYS 21–30</text><text x="990" y="146" font-size="28" font-weight="700" fill="#fff">Swing Games</text><text x="990" y="235" font-size="64">🎮</text><text x="990" y="285" font-size="21" fill="#334155">GUI · Game Loops · 5 Games</text></g>
+</g></svg>

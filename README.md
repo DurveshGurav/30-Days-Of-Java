@@ -1,4 +1,87 @@
+<div align="center">
+
+![30 Days of Java — From Hello World to Playable 2D Games](./assets/banner.svg)
+
 # ☕ 30 Days Of Java
+
+### From `HelloWorld` to five playable 2D games — one day, one topic, one project at a time.
+
+[![Java](https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
+[![Days](https://img.shields.io/badge/Challenge-30_Days-blue?style=for-the-badge)](#-the-30-day-roadmap)
+[![Games](https://img.shields.io/badge/Playable_Games-5-success?style=for-the-badge)](#-the-five-games)
+[![Stars](https://img.shields.io/github/stars/DurveshGurav/30-Days-Of-Java?style=for-the-badge)](https://github.com/DurveshGurav/30-Days-Of-Java/stargazers)
+
+**[Start Day 1](#-day-1)** · **[See the roadmap](#-the-30-day-roadmap)** · **[Play the games](#-the-five-games)** · **[How to run](#-how-to-run)**
+
+</div>
+
+---
+
+## ✨ What is this?
+
+**30 Days Of Java** is a step-by-step learning challenge that takes you from installing the JDK and writing your first line of Java, through OOP, collections and file I/O, all the way to building **five complete, playable 2D desktop games** with Java AWT/Swing.
+
+No prior Java needed. Every day has a focused lesson, runnable examples, exercises, and — on most days — a mini-project you actually finish.
+
+| 🧱 Foundations | 🧩 OOP & Beyond | 🎮 Games |
+|---|---|---|
+| Variables, input, loops, methods, arrays | Classes, inheritance, interfaces, collections, files, threads | Swing windows, game loops, collision, 5 playable games |
+| Days 1–10 | Days 11–20 | Days 21–30 |
+
+![30-day roadmap: Foundations, OOP & Collections, Swing Games](./assets/roadmap.svg)
+
+## 🎮 The five games
+
+By Day 29 you won't just know Java — you'll have built these, from scratch, in plain Java Swing:
+
+![Whac-A-Mole, Tic-Tac-Toe, Snake, Sudoku and Pac-Man](./assets/games-showcase.svg)
+
+| Game | Day | Folder | What you'll learn |
+|---|---|---|---|
+| 🐹 Whac-A-Mole | 25 | [`games/whac_a_mole`](./games/whac_a_mole) | Timers, mouse events, score & lives |
+| ❌ Tic-Tac-Toe | 26 | [`games/tic_tac_toe`](./games/tic_tac_toe) | Buttons, turn logic, win detection |
+| 🐍 Snake | 27 | [`games/snake`](./games/snake) | Game loop, keyboard input, grid movement |
+| 🔢 Sudoku | 28 | [`games/sudoku`](./games/sudoku) | 2D arrays, validation, puzzle logic |
+| 👾 Pac-Man | 29 | [`games/pac_man`](./games/pac_man) | Tile maps, sprites, enemy movement |
+
+## 🚀 How to run
+
+**You need:** JDK 17 or newer ([Eclipse Temurin](https://adoptium.net/) recommended) and any editor — IntelliJ IDEA or VS Code with the Extension Pack for Java.
+
+```bash
+# Clone the repo
+git clone https://github.com/DurveshGurav/30-Days-Of-Java.git
+cd 30-Days-Of-Java
+
+# Check your Java version
+javac -version
+java -version
+
+# Run Day 1
+cd 01_Day_Introduction
+javac HelloWorld.java
+java HelloWorld
+
+# Or jump straight to a game, e.g. Snake
+cd ../../games/snake
+javac App.java SnakeGame.java
+java App
+```
+
+> 💡 **Tip:** One day at a time. Read the lesson, run every example, do the exercises, then build the project before moving on. Consistency beats speed — 30 small wins compound.
+
+## 📁 Repository layout
+
+```text
+30-Days-Of-Java/
+├── 01_Day_Introduction/        # Day 1 lives in this README + HelloWorld.java
+├── 02_Day_.../  →  30_Day_.../ # One folder per day: lesson (.md) + examples (.java)
+├── data/                       # Sample .txt / .csv files for file-I/O lessons
+├── games/                      # The 5 complete Swing games (Days 25–29)
+└── assets/                     # Images used in this README
+```
+
+## 🗺️ The 30-day roadmap
 
 | # Day | Topics |
 |------|:---------------------------------------------------------:|
@@ -33,7 +116,14 @@
 | 29 | [Game Project 5: Pac-Man](./29_Day_Pac_man_game/29_pac_man_game.md) — **Playable Game:** [Pac-Man](./games/pac_man) |
 | 30 | [Conclusions & Next Steps](./30_Day_Conclusions/30_conclusions.md) — Packaging JARs, Frameworks & Portfolio |
 
-<small>☕☕☕ HAPPY CODING ☕☕☕</small>
+
+<div align="center">
+
+☕☕☕ **HAPPY CODING** ☕☕☕
+
+*If this challenge helps you, consider giving the repo a ⭐ — it helps other learners find it.*
+
+</div>
 
 ---
 
