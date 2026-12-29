@@ -11,7 +11,7 @@
 [![Games](https://img.shields.io/badge/Playable_Games-5-success?style=for-the-badge)](#-the-five-games)
 [![Stars](https://img.shields.io/github/stars/DurveshGurav/30-Days-Of-Java?style=for-the-badge)](https://github.com/DurveshGurav/30-Days-Of-Java/stargazers)
 
-**[Start Day 1](#-day-1)** · **[See the roadmap](#-the-30-day-roadmap)** · **[Play the games](#-the-five-games)** · **[How to run](#-how-to-run)**
+**[Start Day 1](#-day-1)** · **[See the roadmap](#-the-30-day-roadmap)** · **[Play the games](#-the-five-games)** · **[Setup](#️-setup--step-by-step)**
 
 </div>
 
@@ -30,6 +30,26 @@ No prior Java needed. Every day has a focused lesson, runnable examples, exercis
 
 ![30-day roadmap: Foundations, OOP & Collections, Swing Games](./assets/roadmap.svg)
 
+
+## 📌 Contents
+
+- [What is this?](#-what-is-this)
+- [The five games](#-the-five-games)
+- [Setup](#️-setup--step-by-step)
+- [Topics covered](#-topics-covered)
+- [The 30-day roadmap](#️-the-30-day-roadmap)
+- [Learning outcomes](#-learning-outcomes)
+- [Progress tracker](#-progress-tracker)
+- [Day 1 lesson](#-day-1)
+
+## 👤 Who is this for?
+
+- **Complete beginners** who want a clear daily path instead of random tutorials
+- **Students** preparing for practicals, viva, or placements who need core Java solid
+- **Self-learners** who learn best by building small projects every day
+
+**Prerequisites:** a computer, JDK 17 or newer, and about 30–60 minutes a day. No prior Java needed.
+
 ## 🎮 The five games
 
 By Day 29 you won't just know Java — you'll have built these, from scratch, in plain Java Swing:
@@ -44,29 +64,62 @@ By Day 29 you won't just know Java — you'll have built these, from scratch, in
 | 🔢 Sudoku | 28 | [`games/sudoku`](./games/sudoku) | 2D arrays, validation, puzzle logic |
 | 👾 Pac-Man | 29 | [`games/pac_man`](./games/pac_man) | Tile maps, sprites, enemy movement |
 
-## 🚀 How to run
+## 🛠️ Setup — step by step
 
-**You need:** JDK 17 or newer ([Eclipse Temurin](https://adoptium.net/) recommended) and any editor — IntelliJ IDEA or VS Code with the Extension Pack for Java.
+### 1. Download Java JDK
+
+Download and install **JDK 17 or newer** (21 LTS recommended):
+
+- **Eclipse Temurin (recommended, free):** https://adoptium.net/temurin/releases/
+- **Oracle JDK:** https://www.oracle.com/java/technologies/downloads/
+
+On Windows, tick **“Add to PATH”** and **“Set JAVA_HOME”** if the installer offers them. Then verify in a new terminal:
+
+```bash
+javac -version
+java -version
+```
+
+Both should print a version (for example `javac 21.0.5`). If `javac` is not recognized, see the `JAVA_HOME` / `PATH` steps in the Day 1 lesson below.
+
+### 2. Install VS Code + Java extension
+
+1. Download VS Code: https://code.visualstudio.com/download
+2. Open VS Code → **Extensions** (`Ctrl+Shift+X`)
+3. Install **Extension Pack for Java** by Microsoft (`vscjava.vscode-java-pack`) — it bundles Language Support, Debugger, Test Runner, Maven and Project Manager for Java
+4. Open this repo folder in VS Code: **File → Open Folder → `30-Days-Of-Java`**
+
+IntelliJ IDEA Community Edition also works well: https://www.jetbrains.com/idea/download/
+
+### 3. Compile and run in CMD / terminal
 
 ```bash
 # Clone the repo
 git clone https://github.com/DurveshGurav/30-Days-Of-Java.git
 cd 30-Days-Of-Java
 
-# Check your Java version
-javac -version
-java -version
-
-# Run Day 1
+# Day 1 example
 cd 01_Day_Introduction
 javac HelloWorld.java
 java HelloWorld
+```
 
-# Or jump straight to a game, e.g. Snake
-cd ../../games/snake
+For any other day, `cd` into that day's folder, compile the `.java` file with `javac FileName.java`, then run it with `java FileName` (no `.java` extension when running). For a game, for example Snake:
+
+```bash
+cd games/snake
 javac App.java SnakeGame.java
 java App
 ```
+
+### 4. Compile and run in VS Code
+
+1. Open the day's `.java` file (for example `01_Day_Introduction/HelloWorld.java`)
+2. Wait for the Java extension to finish loading (bottom status bar)
+3. Click **Run** above the `main` method, or press `F5` to run with the debugger
+4. Output appears in the **Terminal / Debug Console** at the bottom; type input there when a program uses `Scanner`
+
+> If VS Code says no JDK was found, press `Ctrl+Shift+P`, run **Java: Configure Java Runtime**, and select your installed JDK 17+.
 
 > 💡 **Tip:** One day at a time. Read the lesson, run every example, do the exercises, then build the project before moving on. Consistency beats speed — 30 small wins compound.
 
@@ -150,6 +203,42 @@ java App
     - [Exercises: Level 1](#exercises-level-1)
     - [Exercises: Level 2](#exercises-level-2)
     - [Exercises: Level 3](#exercises-level-3)
+
+
+## 🧭 Topics covered
+
+| Area | What you cover | Days |
+|---|---|---|
+| Core Java | Variables, data types, input, operators, strings, conditionals, loops, methods, arrays | 1–10 |
+| Object-oriented programming | Classes, constructors, static, encapsulation, inheritance, abstraction, interfaces, polymorphism, composition | 11–15 |
+| Java essentials | Wrapper classes, `ArrayList`, `HashMap`, enums, exceptions, file I/O, date/time, audio, threads | 16–20 |
+| GUI & game development | Swing windows, custom painting, sprites, game loops, timers, keyboard/mouse input, collision | 21–24 |
+| Playable games | Whac-A-Mole, Tic-Tac-Toe, Snake, Sudoku, Pac-Man | 25–29 |
+| Wrap-up | Conclusions and next steps | 30 |
+
+## 🎯 Learning outcomes
+
+By the end of Day 30 you will be able to:
+
+- Write, compile, and run Java programs from the terminal and an IDE
+- Use variables, loops, methods, arrays, and strings confidently
+- Design classes with encapsulation, inheritance, interfaces, and polymorphism
+- Work with collections, handle exceptions, and read/write files
+- Build Swing windows with custom painting, input handling, and collision
+- Ship five complete, playable 2D games in plain Java
+
+## ✅ Progress tracker
+
+Tick each day as you finish it. Fork this repo and check them off in your copy.
+
+- [ ] Days 1–10 · Foundations
+- [ ] Days 11–15 · OOP
+- [ ] Days 16–20 · Collections, files & threads
+- [ ] Days 21–24 · Swing & game basics
+- [ ] Days 25–29 · Five playable games
+- [ ] Day 30 · Conclusions & next steps
+
+---
 
 # 📘 Day 1
 
