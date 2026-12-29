@@ -7,7 +7,7 @@
 ### From `HelloWorld` to five playable 2D games — one day, one topic, one project at a time.
 
 [![Java](https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Days](https://img.shields.io/badge/Challenge-30_Days-blue?style=for-the-badge)](#-the-30-day-roadmap)
+[![Days](https://img.shields.io/badge/Completed-30%2F30_Days-success?style=for-the-badge)](#-the-30-day-roadmap)
 [![Games](https://img.shields.io/badge/Playable_Games-5-success?style=for-the-badge)](#-the-five-games)
 [![Stars](https://img.shields.io/github/stars/DurveshGurav/30-Days-Of-Java?style=for-the-badge)](https://github.com/DurveshGurav/30-Days-Of-Java/stargazers)
 
@@ -21,7 +21,7 @@
 
 **30 Days Of Java** is a step-by-step learning challenge that takes you from installing the JDK and writing your first line of Java, through OOP, collections and file I/O, all the way to building **five complete, playable 2D desktop games** with Java AWT/Swing.
 
-No prior Java needed. Every day has a focused lesson, runnable examples, exercises, and — on most days — a mini-project you actually finish.
+No prior Java needed. **Status: all 30 days are completed in this repo** — every day below has its lesson and runnable code checked in (Days 25–29 game code lives in [`games/`](./games), Day 1 lesson is at the bottom of this README).
 
 | 🧱 Foundations | 🧩 OOP & Beyond | 🎮 Games |
 |---|---|---|
@@ -136,38 +136,38 @@ java App
 
 ## 🗺️ The 30-day roadmap
 
-| # Day | Topics |
-|------|:---------------------------------------------------------:|
-| 01 | [Introduction & Setup](./README.md) — **Milestone:** `HelloWorld` |
-| 02 | [Variables & Data Types](./02_Day_Variables_and_data_types/02_variables_and_data_types.md) — Primitive & Reference Types |
-| 03 | [User Input & Scanner](./03_Day_User_input_and_scanner/03_user_input_and_scanner.md) — **Project:** Mad Libs Game |
-| 04 | [Operators & Math Class](./04_Day_Operators_and_math/04_operators_and_math.md) — **Project:** Shopping Cart Calculator |
-| 05 | [Strings & printf Formatting](./05_Day_Strings_and_printf/05_strings_and_printf.md) — **Project:** Compound Interest Calculator |
-| 06 | [Conditionals & Enhanced Switches](./06_Day_Conditionals_and_switches/06_conditionals_and_switches.md) — **Project:** Console Calculator |
-| 07 | [Loops (`while`, `do-while`, `for`)](./07_Day_Loops/07_loops.md) — **Project:** Number Guessing Game |
-| 08 | [Methods, Overloading & Scope](./08_Day_Methods_and_overloading/08_methods_and_overloading.md) — **Project:** Banking Program |
-| 09 | [1D Arrays & Varargs](./09_Day_Arrays/09_arrays.md) — **Project:** ASCII Dice Roller |
-| 10 | [2D Arrays & Grid Logic](./10_Day_2D_arrays/10_2d_arrays.md) — **Project:** Console Quiz Game |
-| 11 | [Classes, Objects & Constructors](./11_Day_Classes_and_objects/11_classes_and_objects.md) — OOP Foundations |
-| 12 | [Static, Packages & Encapsulation](./12_Day_Static_and_encapsulation/12_static_and_encapsulation.md) — Access Control & Getters/Setters |
-| 13 | [Inheritance & `super`](./13_Day_Inheritance_and_super/13_inheritance_and_super.md) — Method Overriding |
-| 14 | [Abstraction & Interfaces](./14_Day_Abstraction_and_interfaces/14_abstraction_and_interfaces.md) — Contracts & Multiple Capabilities |
-| 15 | [Polymorphism & Composition](./15_Day_Polymorphism_and_composition/15_polymorphism_and_composition.md) — Dynamic Dispatch & Object Design |
-| 16 | [Wrapper Classes & Collections (`ArrayList`, `HashMap`)](./16_Day_Wrapper_classes_and_collections/16_wrapper_classes_and_collections.md) — **Project:** Rock Paper Scissors |
-| 17 | [Enums & Game States](./17_Day_Enums_and_slot_machine/17_enums_and_slot_machine.md) — **Project:** Slot Machine |
-| 18 | [Exception Handling](./18_Day_Exception_handling/18_exception_handling.md) — `try`, `catch`, `finally`, Custom Exceptions |
-| 19 | [File I/O (`FileWriter`, `BufferedReader`, NIO)](./19_Day_File_handling/19_file_handling.md) — **Project:** Word Guessing / Score Reader |
-| 20 | [Date/Time, Audio & Threads](./20_Day_Audio_timers_and_threads/20_audio_timers_and_threads.md) — **Project:** Console Alarm Clock |
-| 21 | [Java Swing Windows (`JFrame` & `JPanel`)](./21_Day_Swing_windows_and_frames/21_swing_windows_and_frames.md) — **Milestone:** First GUI Window |
-| 22 | [Custom Painting & Sprites (`Graphics2D`)](./22_Day_Custom_painting_and_sprites/22_custom_painting_and_sprites.md) — **Milestone:** Procedural 2D Canvas |
-| 23 | [Game Loop & Swing `Timer`](./23_Day_Game_loop_and_timers/23_game_loop_and_timers.md) — **Milestone:** Bouncing Ball Animation |
-| 24 | [Keyboard, Mouse Input & AABB Collision](./24_Day_Keyboard_and_mouse_input/24_keyboard_and_mouse_input.md) — **Milestone:** Interactive Input Arena |
-| 25 | [Game Project 1: Whac-A-Mole](./25_Day_Whac_a_mole_game/25_whac_a_mole_game.md) — **Playable Game:** [Whac-A-Mole](./games/whac_a_mole) |
-| 26 | [Game Project 2: Tic-Tac-Toe](./26_Day_Tic_tac_toe_game/26_tic_tac_toe_game.md) — **Playable Game:** [Tic-Tac-Toe](./games/tic_tac_toe) |
-| 27 | [Game Project 3: Snake](./27_Day_Snake_game/27_snake_game.md) — **Playable Game:** [Snake](./games/snake) |
-| 28 | [Game Project 4: Sudoku](./28_Day_Sudoku_game/28_sudoku_game.md) — **Playable Game:** [Sudoku](./games/sudoku) |
-| 29 | [Game Project 5: Pac-Man](./29_Day_Pac_man_game/29_pac_man_game.md) — **Playable Game:** [Pac-Man](./games/pac_man) |
-| 30 | [Conclusions & Next Steps](./30_Day_Conclusions/30_conclusions.md) — Packaging JARs, Frameworks & Portfolio |
+| Day | Status | Topics | Code I wrote |
+|------|:------:|---|---|
+| 01 | ✅ Done | [Introduction & Setup](./README.md) — **Milestone:** `HelloWorld` | [`HelloWorld.java`](./01_Day_Introduction/HelloWorld.java) |
+| 02 | ✅ Done | [Variables & Data Types](./02_Day_Variables_and_data_types/02_variables_and_data_types.md) — Primitive & Reference Types | [`VariablesDemo.java`](./02_Day_Variables_and_data_types/VariablesDemo.java) |
+| 03 | ✅ Done | [User Input & Scanner](./03_Day_User_input_and_scanner/03_user_input_and_scanner.md) — **Project:** Mad Libs Game | [`MadLibsGame.java`](./03_Day_User_input_and_scanner/MadLibsGame.java) |
+| 04 | ✅ Done | [Operators & Math Class](./04_Day_Operators_and_math/04_operators_and_math.md) — **Project:** Shopping Cart Calculator | [`ShoppingCartCalculator.java`](./04_Day_Operators_and_math/ShoppingCartCalculator.java) |
+| 05 | ✅ Done | [Strings & printf Formatting](./05_Day_Strings_and_printf/05_strings_and_printf.md) — **Project:** Compound Interest Calculator | [`CompoundInterestCalculator.java`](./05_Day_Strings_and_printf/CompoundInterestCalculator.java) |
+| 06 | ✅ Done | [Conditionals & Enhanced Switches](./06_Day_Conditionals_and_switches/06_conditionals_and_switches.md) — **Project:** Console Calculator | [`ConsoleCalculator.java`](./06_Day_Conditionals_and_switches/ConsoleCalculator.java) |
+| 07 | ✅ Done | [Loops (`while`, `do-while`, `for`)](./07_Day_Loops/07_loops.md) — **Project:** Number Guessing Game | [`NumberGuessingGame.java`](./07_Day_Loops/NumberGuessingGame.java) |
+| 08 | ✅ Done | [Methods, Overloading & Scope](./08_Day_Methods_and_overloading/08_methods_and_overloading.md) — **Project:** Banking Program | [`BankingProgram.java`](./08_Day_Methods_and_overloading/BankingProgram.java) |
+| 09 | ✅ Done | [1D Arrays & Varargs](./09_Day_Arrays/09_arrays.md) — **Project:** ASCII Dice Roller | [`DiceRoller.java`](./09_Day_Arrays/DiceRoller.java) |
+| 10 | ✅ Done | [2D Arrays & Grid Logic](./10_Day_2D_arrays/10_2d_arrays.md) — **Project:** Console Quiz Game | [`QuizGame.java`](./10_Day_2D_arrays/QuizGame.java) |
+| 11 | ✅ Done | [Classes, Objects & Constructors](./11_Day_Classes_and_objects/11_classes_and_objects.md) — OOP Foundations | [`CarDemo.java`](./11_Day_Classes_and_objects/CarDemo.java) |
+| 12 | ✅ Done | [Static, Packages & Encapsulation](./12_Day_Static_and_encapsulation/12_static_and_encapsulation.md) — Access Control & Getters/Setters | [`BankAccountDemo.java`](./12_Day_Static_and_encapsulation/BankAccountDemo.java) |
+| 13 | ✅ Done | [Inheritance & `super`](./13_Day_Inheritance_and_super/13_inheritance_and_super.md) — Method Overriding | [`InheritanceDemo.java`](./13_Day_Inheritance_and_super/InheritanceDemo.java) |
+| 14 | ✅ Done | [Abstraction & Interfaces](./14_Day_Abstraction_and_interfaces/14_abstraction_and_interfaces.md) — Contracts & Multiple Capabilities | [`InterfacesDemo.java`](./14_Day_Abstraction_and_interfaces/InterfacesDemo.java) |
+| 15 | ✅ Done | [Polymorphism & Composition](./15_Day_Polymorphism_and_composition/15_polymorphism_and_composition.md) — Dynamic Dispatch & Object Design | [`PolymorphismDemo.java`](./15_Day_Polymorphism_and_composition/PolymorphismDemo.java) |
+| 16 | ✅ Done | [Wrapper Classes & Collections (`ArrayList`, `HashMap`)](./16_Day_Wrapper_classes_and_collections/16_wrapper_classes_and_collections.md) — **Project:** Rock Paper Scissors | [`RockPaperScissors.java`](./16_Day_Wrapper_classes_and_collections/RockPaperScissors.java) |
+| 17 | ✅ Done | [Enums & Game States](./17_Day_Enums_and_slot_machine/17_enums_and_slot_machine.md) — **Project:** Slot Machine | [`SlotMachine.java`](./17_Day_Enums_and_slot_machine/SlotMachine.java) |
+| 18 | ✅ Done | [Exception Handling](./18_Day_Exception_handling/18_exception_handling.md) — `try`, `catch`, `finally`, Custom Exceptions | [`ExceptionHandlingDemo.java`](./18_Day_Exception_handling/ExceptionHandlingDemo.java) |
+| 19 | ✅ Done | [File I/O (`FileWriter`, `BufferedReader`, NIO)](./19_Day_File_handling/19_file_handling.md) — **Project:** File Manager | [`FileManager.java`](./19_Day_File_handling/FileManager.java) |
+| 20 | ✅ Done | [Date/Time, Audio & Threads](./20_Day_Audio_timers_and_threads/20_audio_timers_and_threads.md) — **Project:** Console Alarm Clock | [`AlarmClock.java`](./20_Day_Audio_timers_and_threads/AlarmClock.java) |
+| 21 | ✅ Done | [Java Swing Windows (`JFrame` & `JPanel`)](./21_Day_Swing_windows_and_frames/21_swing_windows_and_frames.md) — **Milestone:** First GUI Window | [`FirstWindow.java`](./21_Day_Swing_windows_and_frames/FirstWindow.java) |
+| 22 | ✅ Done | [Custom Painting & Sprites (`Graphics2D`)](./22_Day_Custom_painting_and_sprites/22_custom_painting_and_sprites.md) — **Milestone:** Procedural 2D Canvas | [`GraphicsPlayground.java`](./22_Day_Custom_painting_and_sprites/GraphicsPlayground.java) |
+| 23 | ✅ Done | [Game Loop & Swing `Timer`](./23_Day_Game_loop_and_timers/23_game_loop_and_timers.md) — **Milestone:** Bouncing Ball Animation | [`BouncingBallLoop.java`](./23_Day_Game_loop_and_timers/BouncingBallLoop.java) |
+| 24 | ✅ Done | [Keyboard, Mouse Input & AABB Collision](./24_Day_Keyboard_and_mouse_input/24_keyboard_and_mouse_input.md) — **Milestone:** Interactive Input Arena | [`InputArena.java`](./24_Day_Keyboard_and_mouse_input/InputArena.java) |
+| 25 | ✅ Done | [Game Project 1: Whac-A-Mole](./25_Day_Whac_a_mole_game/25_whac_a_mole_game.md) — **Playable Game:** [Whac-A-Mole](./games/whac_a_mole) | [`WhacAMole.java`](./games/whac_a_mole/WhacAMole.java) |
+| 26 | ✅ Done | [Game Project 2: Tic-Tac-Toe](./26_Day_Tic_tac_toe_game/26_tic_tac_toe_game.md) — **Playable Game:** [Tic-Tac-Toe](./games/tic_tac_toe) | [`TicTacToe.java`](./games/tic_tac_toe/TicTacToe.java) |
+| 27 | ✅ Done | [Game Project 3: Snake](./27_Day_Snake_game/27_snake_game.md) — **Playable Game:** [Snake](./games/snake) | [`SnakeGame.java`](./games/snake/SnakeGame.java) |
+| 28 | ✅ Done | [Game Project 4: Sudoku](./28_Day_Sudoku_game/28_sudoku_game.md) — **Playable Game:** [Sudoku](./games/sudoku) | [`Sudoku.java`](./games/sudoku/Sudoku.java) |
+| 29 | ✅ Done | [Game Project 5: Pac-Man](./29_Day_Pac_man_game/29_pac_man_game.md) — **Playable Game:** [Pac-Man](./games/pac_man) | [`PacMan.java`](./games/pac_man/PacMan.java) |
+| 30 | ✅ Done | [Conclusions & Next Steps](./30_Day_Conclusions/30_conclusions.md) — Packaging JARs, Frameworks & Portfolio | [`30_conclusions.md`](./30_Day_Conclusions/30_conclusions.md) |
 
 
 <div align="center">
@@ -229,14 +229,14 @@ By the end of Day 30 you will be able to:
 
 ## ✅ Progress tracker
 
-Tick each day as you finish it. Fork this repo and check them off in your copy.
+**My progress: 30 / 30 days completed ✅** — all lessons and code are in this repo. Fork it and use the same tracker for your own run:
 
-- [ ] Days 1–10 · Foundations
-- [ ] Days 11–15 · OOP
-- [ ] Days 16–20 · Collections, files & threads
-- [ ] Days 21–24 · Swing & game basics
-- [ ] Days 25–29 · Five playable games
-- [ ] Day 30 · Conclusions & next steps
+- [x] Days 1–10 · Foundations — HelloWorld to 2D arrays & quiz game
+- [x] Days 11–15 · OOP — classes to polymorphism & composition
+- [x] Days 16–20 · Collections, files & threads — Rock Paper Scissors, Slot Machine, File Manager, Alarm Clock
+- [x] Days 21–24 · Swing & game basics — first window, painting, game loop, input arena
+- [x] Days 25–29 · Five playable games — Whac-A-Mole, Tic-Tac-Toe, Snake, Sudoku, Pac-Man
+- [x] Day 30 · Conclusions & next steps
 
 ---
 
